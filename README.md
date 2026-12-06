@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @Octoberweather
-- 👀 I’m interested in ... ecological niche modeling, spatial analysis and visualization
-- 🌱 I’m currently learning ... Python, ArcPy, SQL
-- 💞️ I’m looking to collaborate on ... ecological niche modeling projects
+- 👀 I’m interested in ... science media, ecological niche modeling, programming
+- 🌱 I’m currently learning ... production management
+- 💞️ I’m looking to collaborate on ... science media
 - 📫 How to reach me ... message on this channel
 - https://www.linkedin.com/in/nicole-m-r/
 
